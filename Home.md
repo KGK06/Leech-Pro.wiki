@@ -1,4 +1,4 @@
-### Deploying Leech-Pro on Heroku with Github Workflows
+# Deploying Leech-Pro on Heroku with Github Workflows
 
 ## Pre-requisites
  - Heroku account. 
